@@ -1,0 +1,16 @@
+{
+	"name": "restless-bush-cee9",
+	"type": "module",
+	"scripts": {
+		"dev": "wrangler dev",
+		"deploy": "wrangler deploy --minify",
+		"cf-typegen": "wrangler types --env-interface CloudflareBindings"
+	},
+	"dependencies": {
+		"hono": "^4.12.21"
+	},
+	"devDependencies": {
+		"@types/node": "^22.15.3",
+		"wrangler": "^4.94.0"
+	}
+}
